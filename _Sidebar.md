@@ -1,0 +1,2 @@
+- [[Home|wiki]]
+- [[Grinrelay Installation Guide|]]
