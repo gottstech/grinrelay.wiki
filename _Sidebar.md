@@ -1,2 +1,3 @@
 - [[Home]]
 - [[Grinrelay Installation Guide|Grin-Relay-Server-Installation-Guide]]
+- [[Bech32 Grin Relay Address|Bech32-Grin-Relay-Address]]
