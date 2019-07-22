@@ -1,2 +1,2 @@
-- [[Home|wiki]]
-- [[Grinrelay Installation Guide|]]
+- [[Home]]
+- [[Grinrelay Installation Guide|Grin-Relay-Server-Installation-Guide]]
