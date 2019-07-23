@@ -25,7 +25,7 @@ For example, here are some Floonet addresses:
 
 ### `-` Splitter
 
-To make it more readable, we use `5` minus sign to split the address string into `6` parts:
+To make this address string more readable, we use 5 minus sign (`-`) to split the address string into 6 parts:
 - The 1st part is the `tn1` or `gn1`.
 - The 2nd part is the 1st `8` elements from the whole `59` elements.
 - The 3rd/4th/5th part each is the coming `15` elements.
