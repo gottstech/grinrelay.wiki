@@ -1,6 +1,6 @@
 Inspired by [BIP-0173](https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki) base32 address, we also use base32 address for Grin Relay.
 
-Comparing to Base58 address, this base32 / Bech32 address has the following benifits:
+Comparing to Base58 address, this base32 / Bech32 address has the following benefits:
 
 | Address Scheme --> | Bech32 / Base32 | Base58 |
 |:-------------|:-------------|:-----|
